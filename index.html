@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Centro de Denuncias</title>
+<meta
+name="description"
+content="Página oficial de denuncias escolares del Instituto Steve Jobs">
+
+<link rel="stylesheet"
+href="style.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>Centro de Denuncias</h1>
+
+<p>
+Reporta bullying,
+acoso o problemas escolares.
+</p>
+
+<form id="formulario">
+
+<input
+type="text"
+id="nombre"
+placeholder="Nombre (opcional)"
+>
+
+<textarea
+id="mensaje"
+placeholder="Describe lo ocurrido"
+required
+></textarea>
+
+<button type="submit">
+Enviar denuncia
+</button>
+
+</form>
+<button id="borrar">
+Borrar denuncias
+</button>
+
+<div id="lista-denuncias">
+
+<h2>Denuncias</h2>
+
+<ul id="denuncias"></ul>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
