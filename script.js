@@ -92,7 +92,15 @@ alert("Denuncias borradas");
 }
 );
 
-function verDenuncias(){
+
+```
+```javascript
+const panelBtn =
+document.getElementById("panelBtn");
+
+panelBtn.addEventListener(
+"click",
+function(){
 
 const contraseña =
 prompt("Ingresa la contraseña");
@@ -108,4 +116,5 @@ alert("Contraseña incorrecta");
 }
 
 }
+);
 ```
