@@ -1,75 +1,112 @@
+```javascript
 const formulario =
-document.getElementById("formulario")
+document.getElementById("formulario");
 
 const lista =
-document.getElementById("denuncias")
+document.getElementById("denuncias");
 
 let denuncias =
 JSON.parse(
 localStorage.getItem("denuncias")
-) || []
+) || [];
 
-mostrarDenuncias()
+mostrarDenuncias();
 
 formulario.addEventListener(
 "submit",
 
 function(e){
 
-e.preventDefault()
+e.preventDefault();
 
 const nombre =
-document.getElementById("nombre").value
+document.getElementById("nombre").value;
 
 const mensaje =
-document.getElementById("mensaje").value
+document.getElementById("mensaje").value;
 
 const nuevaDenuncia = {
 
-nombre,
-mensaje
+nombre: nombre,
+mensaje: mensaje
 
-}
+};
 
-denuncias.push(
-nuevaDenuncia
-)
+denuncias.push(nuevaDenuncia);
 
 localStorage.setItem(
 "denuncias",
 JSON.stringify(denuncias)
-)
+);
 
-mostrarDenuncias()
+mostrarDenuncias();
 
-formulario.reset()
+formulario.reset();
 
-alert("Denuncia enviada")
+alert("Denuncia enviada");
 
 }
-)
+);
 
 function mostrarDenuncias(){
 
-lista.innerHTML = ""
+lista.innerHTML = "";
 
-denuncias.forEach(
-function(denuncia){
+denuncias.forEach(function(denuncia){
 
 const li =
-document.createElement("li")
+document.createElement("li");
 
-li.innerHTML = `
+li.innerHTML =
 
-<b>${denuncia.nombre || "Anónimo"}</b>
-<br>
-${denuncia.mensaje}
+"<b>" +
+(denuncia.nombre || "Anónimo") +
+"</b><br><br>" +
+denuncia.mensaje;
 
-`
+lista.appendChild(li);
 
-lista.appendChild(li)
-
-}
-)
+});
 
 }
+
+const botonBorrar =
+document.getElementById("borrar");
+
+botonBorrar.addEventListener(
+"click",
+
+function(){
+
+localStorage.removeItem(
+"denuncias"
+);
+
+denuncias = [];
+
+mostrarDenuncias();
+
+alert("Denuncias borradas");
+
+}
+);
+
+function verDenuncias(){
+
+const contraseña =
+prompt("Contraseña");
+
+if(contraseña === "STEVE123"){
+
+document.getElementById(
+"panel"
+).style.display = "block";
+
+}else{
+
+alert("Contraseña incorrecta");
+
+}
+
+}
+```

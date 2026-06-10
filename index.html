@@ -1,29 +1,32 @@
+```html
 <!DOCTYPE html>
 <html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport"
-content="width=device-width, initial-scale=1.0">
 
-<title>Centro de Denuncias</title>
-<meta
-name="description"
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="google-site-verification"
+content="HeCsF0rpLBxGZzLhEqDfNEQFR5sExoFz-IPmAfqN4aY" />
+
+<meta name="description"
 content="Página oficial de denuncias escolares del Instituto Steve Jobs">
 
-<link rel="stylesheet"
-href="style.css">
+<title>Instituto Steve Jobs Denuncias</title>
+
+<link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
 <div class="contenedor">
 
-<h1>Centro de Denuncias</h1>
+<h1>Instituto Steve Jobs</h1>
 
-<p>
-Reporta bullying,
-acoso o problemas escolares.
-</p>
+<p>Centro privado de denuncias escolares</p>
 
 <form id="formulario">
 
@@ -35,22 +38,26 @@ placeholder="Nombre (opcional)"
 
 <textarea
 id="mensaje"
-placeholder="Describe lo ocurrido"
-required
-></textarea>
+placeholder="Escribe tu denuncia"
+required></textarea>
 
 <button type="submit">
 Enviar denuncia
 </button>
 
 </form>
+
 <button id="borrar">
 Borrar denuncias
 </button>
 
-<div id="lista-denuncias">
+<button onclick="verDenuncias()">
+Panel privado
+</button>
 
-<h2>Denuncias</h2>
+<div id="panel">
+
+<h2>Denuncias privadas</h2>
 
 <ul id="denuncias"></ul>
 
@@ -62,3 +69,4 @@ Borrar denuncias
 
 </body>
 </html>
+```
