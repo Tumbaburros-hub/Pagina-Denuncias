@@ -5,6 +5,9 @@ document.getElementById("formulario");
 const lista =
 document.getElementById("denuncias");
 
+const panel =
+document.getElementById("panel");
+
 let denuncias =
 JSON.parse(
 localStorage.getItem("denuncias")
@@ -14,7 +17,6 @@ mostrarDenuncias();
 
 formulario.addEventListener(
 "submit",
-
 function(e){
 
 e.preventDefault();
@@ -75,7 +77,6 @@ document.getElementById("borrar");
 
 botonBorrar.addEventListener(
 "click",
-
 function(){
 
 localStorage.removeItem(
@@ -94,13 +95,11 @@ alert("Denuncias borradas");
 function verDenuncias(){
 
 const contraseña =
-prompt("Contraseña");
+prompt("Ingresa la contraseña");
 
 if(contraseña === "STEVE123"){
 
-document.getElementById(
-"panel"
-).style.display = "block";
+panel.style.display = "block";
 
 }else{
 
